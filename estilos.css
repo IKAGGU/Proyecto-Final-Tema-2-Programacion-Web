@@ -1,0 +1,52 @@
+/*Estilos*/
+body {
+    font-family:Sans-serif, Arial;
+    color: #ffffff;
+    footer{
+        color: #000000;
+    }
+}
+
+#nombre {
+    font-size: 1.5rem;
+    text-decoration: underline;
+}
+/*Encabezado*/
+body{
+    background-color: #faebd7;
+}
+
+
+header {
+    background-color:#020279;
+    color: #ffffff;
+    margin: 35px;
+    padding: 0.1rem;
+    padding-bottom: 1rem;
+    text-align: center;
+    h1{
+    font-size: 5rem;
+    font-family: Georgia, serif;
+    text-decoration: underline overline;
+    }
+}
+
+article{
+    background-color:#3434a0;
+    margin: 75px;
+    padding: 32px;
+    h1{
+        border-bottom: 4px solid #ffefef;
+    }
+}
+
+footer{
+    padding: 16px;
+}
+
+/*Navegación*/
+nav ul {
+    list-style: square;
+    padding: 0;
+    inline-size: 2px;
+}
